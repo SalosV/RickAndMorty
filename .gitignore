@@ -1,0 +1,31 @@
+# Android Studio / IntelliJ
+.idea/
+*.iml
+.gradle/
+build/
+capture/
+local.properties
+
+# Android App
+**/build/
+*.apk
+*.ap_
+*.dex
+*.class
+
+# Log files
+*.log
+
+# Keystore files
+*.jks
+*.keystore
+
+# macOS
+.DS_Store
+
+# Gradle
+gradle-app.setting
+!gradle-wrapper.jar
+
+# Captures and data
+captures/
