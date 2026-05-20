@@ -1,0 +1,14 @@
+<resources>
+    <string name="app_name">RickAndMorty</string>
+    <string name="error_network">Sin conexión. Revisa tu internet e intenta de nuevo.</string>
+    <string name="error_server">Error del servidor (código %1$d). Intenta más tarde.</string>
+    <string name="error_unknown">Ocurrió un error inesperado.</string>
+
+    <string name="action_retry">Reintentar</string>
+
+    <string name="cd_character_image">Imagen de %1$s</string>
+
+    <string name="status_alive">Vivo</string>
+    <string name="status_dead">Muerto</string>
+    <string name="status_unknown">Desconocido</string>
+</resources>
